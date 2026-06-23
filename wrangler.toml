@@ -1,4 +1,4 @@
-name = "unlimited-transfer-api"
+name = "transfer-api-gemini"
 main = "src/worker.js"
 compatibility_date = "2025-11-21"
 
